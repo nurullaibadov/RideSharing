@@ -1,0 +1,30 @@
+## .NET Core
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+packages/
+.nuget/
+
+## Logs
+logs/
+*.log
+
+## EF Core migrations (keep these if generated)
+# Uncomment below to ignore auto-generated migrations:
+# src/RideSharing.Infrastructure/Data/Migrations/
+
+## Uploads
+src/RideSharing.API/uploads/
+
+## Sensitive config
+appsettings.Production.json
+secrets.json
+.env
+
+## OS
+.DS_Store
+Thumbs.db
+desktop.ini
